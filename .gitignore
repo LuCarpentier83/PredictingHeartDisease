@@ -1,0 +1,9 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+.idea/
+
+# Kaggle data and generated submissions (too large / downloadable)
+data/*.csv
+*.zip
