@@ -12,6 +12,9 @@ kaggle competitions download -c playground-series-s6e2 -p data
 
 ## Notebooks
 
-- `heart_disease_data_exploration.ipynb` — data exploration
-- `random_forest.ipynb` — random forest model
-- `xgboost.ipynb` — XGBoost model
+- `01_problem_and_metric.ipynb` — the problem and the metric (ROC AUC)
+- `02_data_exploration.ipynb` — data exploration
+- `03_validation.ipynb` — honest validation (holdout, cross-validation, out-of-fold predictions)
+- `04_logistic_regression.ipynb` — logistic regression baseline
+- `05_decision_tree_by_hand.ipynb` — a decision tree built by hand
+- `submission_logistic_regression.ipynb` — Kaggle submission of the logistic regression baseline
